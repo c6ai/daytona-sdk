@@ -29,8 +29,9 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@daytonaio/api-client": "^0.17.1",
-    "@dotenvx/dotenvx": "^1.25.1"
+    "@daytonaio/api-client": "^0.18.0-alpha.1",
+    "@dotenvx/dotenvx": "^1.25.1",
+    "tar": "^7.4.3"
   },
   "devDependencies": {
     "@openapitools/openapi-generator-cli": "^2.15.3",
@@ -45,10 +46,10 @@
     "prettier": "^2.4.1",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
-    "typescript": "^5.8.2",
     "typedoc": "~0.27.7",
     "typedoc-plugin-markdown": "~4.4.2",
-    "typedoc-plugin-merge-modules": "~6.1.0"
+    "typedoc-plugin-merge-modules": "~6.1.0",
+    "typescript": "^5.8.2"
   },
   "lint-staged": {
     "*.{ts,tsx}": [

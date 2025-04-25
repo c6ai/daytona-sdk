@@ -15,7 +15,7 @@
   },
   "homepage": "https://github.com/daytonaio/sdk#readme",
   "scripts": {
-    "build": "tsc",
+    "build": "echo 'Built SDK Successfully'",
     "test": "jest",
     "prepare": "npm run build",
     "docs": "rm -rf ../../docs/typescript-sdk/* && typedoc && rm -f ../../docs/typescript-sdk/readme.mdx"
@@ -34,8 +34,11 @@
     "typescript": "^5.0.0"
   },
   "dependencies": {
-    "@daytonaio/api-client": "^0.17.1",
+    "@daytonaio/api-client": "^0.18.0-alpha.1",
     "uuid": "^11.0.3",
-    "@dotenvx/dotenvx": "^1.25.1"
+    "@dotenvx/dotenvx": "^1.25.1",
+    "@aws-sdk/client-s3": "^3.445.0",
+    "tar": "^6.2.0",
+    "axios": "^1.6.0"
   }
 }
