@@ -35,7 +35,7 @@
   },
   "dependencies": {
     "@daytonaio/api-client": "^0.17.1",
-    "uuid": "^11.0.3",
+    "uuid": "^14.0.0",
     "@dotenvx/dotenvx": "^1.25.1"
   }
 }
